@@ -1,4 +1,4 @@
-export default function JadwalShalat() {
+function JadwalShalat() {
   const prayers = [
     {
       name: "Subuh",
@@ -23,34 +23,17 @@ export default function JadwalShalat() {
   ];
 
   return (
-    <section className="py-12">
-      <div className="max-w-7xl mx-auto px-6">
-        <h2 className="text-3xl font-bold text-center mb-8">
+    <section className="py-1 justify-center">
+      <div className="">
+        <h2 className="text-2xl font-bold text-center mb-8">
           Jadwal Sholat Hari Ini
         </h2>
 
-        <div
-          className="
-          grid
-          grid-cols-2
-          md:grid-cols-5
-          gap-4
-        "
-        >
+        <div className=" grid grid-cols-2 md:grid-cols-5 w-85 gap-3 items-center">
           {prayers.map((prayer) => (
-            <div
-              key={prayer.name}
-              className="
-                bg-white
-                shadow-md
-                rounded-xl
-                p-5
-                text-center
-              "
-            >
-              <h3 className="text-lg font-semibold">{prayer.name}</h3>
-
-              <p className="text-2xl font-bold mt-2">{prayer.time}</p>
+            <div key={prayer.name} className=" bg-white shadow-md rounded-xl py-5 text-center ">
+              <h3 className="text-xs  font-semibold">{prayer.name}</h3>
+              <p className="text-xs font-bold mt-2">{prayer.time}</p>
             </div>
           ))}
         </div>
@@ -58,3 +41,4 @@ export default function JadwalShalat() {
     </section>
   );
 }
+export default JadwalShalat

@@ -1,6 +1,6 @@
-export default function Footer() {
+function Footer() {
   return (
-    <footer className="bg-green-900 text-white">
+    <footer className="bg-gradient-to-r from-green-900 to-green-700 text-white">
         <div className=" mx-auto max-w-7xl px-1 py-5 grid md:grid-cols-[2fr_0.5fr_1fr_1fr] gap-3" >
             {/* Informasi */}
             <div>
@@ -42,9 +42,10 @@ export default function Footer() {
             ></iframe>
             </div>
         </div>
-        <div className=" text-center py-4 border-t border-green-700 " >
+        <div className=" text-center text-xs py-2 border-t border-green-700 " >
         © 2026 Masjid At-Taqwa
         </div>
     </footer>
   );
 }
+export default Footer
