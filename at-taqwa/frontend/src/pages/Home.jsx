@@ -1,12 +1,13 @@
-import JadwalShalat from "../components/Jadwal-Shalat"
+import JadwalShalat from "../components/JadwalShalat"
 function Home() {
   return (
     <main>
       {/* div atas */}
-      <div className="relative w-full h-screen">
-        <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/40">
-          <div className="flex flex-col ml-20 mt-70 p-5">
-            <p className="flex items-center text-taupe-200">Masjid At-Taqwa</p>
+      <div className="relative w-full h-screen z-0">
+        <img src="./src/assets/foto-masjid.jpg" className="w-full h-screen" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 to-black/45">
+          <div className="flex flex-col w-fit h-fit mt-70 px-16 lg:pl-45 ">
+            <p className="flex text-taupe-200">Masjid At-Taqwa</p>
             <p className="text-amber-600 max-w-xl text-justify">
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet
               assumenda itaque deserunt impedit tenetur maiores quaerat aperiam
@@ -17,37 +18,90 @@ function Home() {
             </p>
           </div>
         </div>
-        <img src="./src/assets/foto-masjid.jpg" className="w-full h-screen" />
       </div>
 
       {/* div bawah */}
-      <div className="w-full px-12 grid md:grid-cols-[2fr_1fr] gap-4 justify-center py-3 bg-gray-50 ">
-        <div className="flex flex-col items-center gap-6 shadow-lg shadow-gray-200 bg-white rounded-sm">
-          <h1 className="font-bold font">Masjid At-Taqwa Villa Pamulang</h1>
-          <img
-            className="w-8/12"
-            src="./src/assets/foto-masjid.jpg"
-            alt="foto"
-          />
-          <div className=" max-w-2xl m-5 justify-center text-justify ">
-            <p>
-              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facere
-              quia ipsa repellendus nemo fuga quaerat, provident pariatur saepe,
-              ad eligendi accusantium totam ex ducimus eius minus quae quo
-              culpa! Obcaecati, doloremque illum. Magnam est magni quas nemo in
-              doloribus quo sed, deserunt accusantium aspernatur id, animi illo!
-              Similique accusantium sit hic ab explicabo minus, incidunt fugit
-              qui, rem veritatis nostrum, aut nulla aspernatur sapiente dicta
-              nisi molestiae totam officiis. Nobis explicabo id, ratione est non
-              architecto odio placeat aliquam dolorum laboriosam unde quia!
-              Eligendi, debitis unde eius minus ipsum eum harum porro facilis
-              dignissimos accusamus, veritatis culpa consectetur obcaecati
-              ducimus.
-            </p>
+      <div className="w-full px-12 grid md:grid-cols-[2fr_0.5fr] gap-4 justify-center py-3 bg-gray-50 ">
+        {/* body kiri */}
+        <div className="flex flex-col gap-6 shadow-lg shadow-gray-200 bg-white rounded-sm">
+          <div className=" flex flex-col items-center mt-5">
+            <h1 className="font-bold font">Masjid At-Taqwa Villa Pamulang</h1>
+            <img
+              className="w-8/12"
+              src="./src/assets/foto-masjid.jpg"
+              alt="foto"
+            />
+            <div className=" max-w-2xl m-5 justify-center text-justify ">
+              <p>
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facere
+                quia ipsa repellendus nemo fuga quaerat, provident pariatur
+                saepe, ad eligendi accusantium totam ex ducimus eius minus quae
+                quo culpa! Obcaecati, doloremque illum. Magnam est magni quas
+                nemo in doloribus quo sed, deserunt accusantium aspernatur id,
+                animi illo! Similique accusantium sit hic ab explicabo minus,
+                incidunt fugit qui, rem veritatis nostrum, aut nulla aspernatur
+                sapiente dicta nisi molestiae totam officiis. Nobis explicabo
+                id, ratione est non architecto odio placeat aliquam dolorum
+                laboriosam unde quia! Eligendi, debitis unde eius minus ipsum
+                eum harum porro facilis dignissimos accusamus, veritatis culpa
+                consectetur obcaecati ducimus.
+              </p>
+            </div>
+            <div className="flex flex-col items-center">
+              <h1 className="font-bold font">Masjid At-Taqwa Villa Pamulang</h1>
+              <img
+                className="w-8/12"
+                src="./src/assets/foto-masjid.jpg"
+                alt="foto"
+              />
+              <div className=" max-w-2xl m-5 justify-center text-justify ">
+                <p>
+                  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                  Facere quia ipsa repellendus nemo fuga quaerat, provident
+                  pariatur saepe, ad eligendi accusantium totam ex ducimus eius
+                  minus quae quo culpa! Obcaecati, doloremque illum. Magnam est
+                  magni quas nemo in doloribus quo sed, deserunt accusantium
+                  aspernatur id, animi illo! Similique accusantium sit hic ab
+                  explicabo minus, incidunt fugit qui, rem veritatis nostrum,
+                  aut nulla aspernatur sapiente dicta nisi molestiae totam
+                  officiis. Nobis explicabo id, ratione est non architecto odio
+                  placeat aliquam dolorum laboriosam unde quia! Eligendi,
+                  debitis unde eius minus ipsum eum harum porro facilis
+                  dignissimos accusamus, veritatis culpa consectetur obcaecati
+                  ducimus.
+                </p>
+              </div>
+            </div>
+            <div className="flex flex-col items-center">
+              <h1 className="font-bold font">Masjid At-Taqwa Villa Pamulang</h1>
+              <img
+                className="w-8/12"
+                src="./src/assets/foto-masjid.jpg"
+                alt="foto"
+              />
+              <div className=" max-w-2xl m-5 justify-center text-justify ">
+                <p>
+                  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                  Facere quia ipsa repellendus nemo fuga quaerat, provident
+                  pariatur saepe, ad eligendi accusantium totam ex ducimus eius
+                  minus quae quo culpa! Obcaecati, doloremque illum. Magnam est
+                  magni quas nemo in doloribus quo sed, deserunt accusantium
+                  aspernatur id, animi illo! Similique accusantium sit hic ab
+                  explicabo minus, incidunt fugit qui, rem veritatis nostrum,
+                  aut nulla aspernatur sapiente dicta nisi molestiae totam
+                  officiis. Nobis explicabo id, ratione est non architecto odio
+                  placeat aliquam dolorum laboriosam unde quia! Eligendi,
+                  debitis unde eius minus ipsum eum harum porro facilis
+                  dignissimos accusamus, veritatis culpa consectetur obcaecati
+                  ducimus.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div className=" py-5 shadow-lg shadow-gray-200 bg-white rounded-sm">
+        {/* sidebar kanan */}
+        <div className="sticky top-5 px-3 py-5 w-fit h-fit  shadow-lg shadow-gray-200 bg-white rounded-sm">
           <div className="flex flex-col items-center">
             <JadwalShalat />
           </div>
